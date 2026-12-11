@@ -24,7 +24,7 @@ foreach ($f in $files) {
     if (-not (Test-Path $src)) { throw "Missing build output: $f" }
     Copy-Item $src $stage
 }
-Copy-Item (Join-Path $root 'README.md'), (Join-Path $root 'LICENSE'), (Join-Path $root 'LICENSE-robodust-macos') $stage
+Copy-Item (Join-Path $root 'README.md'), (Join-Path $root 'LICENSE') $stage
 
 $zip = "$stage.zip"
 if (Test-Path $zip) { Remove-Item $zip -Force }

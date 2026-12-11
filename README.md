@@ -22,7 +22,7 @@ Thank you for making something this fun and sharing it as open source. If you en
 - try the Mac version or the browser demo at [robodust.muhraufan.com](https://robodust.muhraufan.com),
 - and if it made you smile, [buy him a coffee](https://www.buymeacoffee.com/notmegapixels).
 
-If you build on this port, please keep his name and the [original license](LICENSE-robodust-macos) with your copy, as he asked.
+If you build on this port, please keep his name with your copy, as he asked.
 
 ## Support the Windows port
 
@@ -85,7 +85,7 @@ If you like it, please star and support [the original](https://github.com/muhrau
 
 ## License
 
-MIT. The Windows code is under [LICENSE](LICENSE). The original RoboDust code and assets are under [LICENSE-robodust-macos](LICENSE-robodust-macos), which must stay with every copy.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
@@ -103,7 +103,7 @@ Bu proje, [Raufan](https://muhraufan.com)'ın yaptığı [macOS için RoboDust](
 
 Bu kadar eğlenceli bir şeyi yapıp açık kaynak olarak paylaştığın için teşekkürler. RoboDust'ı sevdiyseniz [orijinal repoya](https://github.com/muhraufan/robodust) yıldız verin, Mac sürümünü veya tarayıcı demosunu [robodust.muhraufan.com](https://robodust.muhraufan.com) adresinde deneyin ve isterseniz [ona bir kahve ısmarlayın](https://www.buymeacoffee.com/notmegapixels).
 
-Bu port üzerine bir şey yaparsanız, onun isteği üzerine adını ve [orijinal lisansı](LICENSE-robodust-macos) kopyanızda koruyun.
+Bu port üzerine bir şey yaparsanız, onun isteği üzerine adını kopyanızda koruyun.
 
 ### Windows sürümüne destek
 
