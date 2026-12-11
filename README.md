@@ -4,6 +4,8 @@ A robot vacuum for your Windows desktop. It drives around your screen and eats y
 
 [Türkçe için aşağı inin](#türkçe)
 
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy CodeBlanks a coffee" height="50"></a>
+
 ![RoboDust for Windows cleaning the sample mess, with the cat watching](docs/robodust.jpg)
 
 **RoboDust was created by [Raufan](https://muhraufan.com).** This is a Windows port of the original [RoboDust for macOS](https://github.com/muhraufan/robodust) (MIT). The original app is the idea and the reference for the behaviour, the look and the safety rules. The Windows version is a new implementation, see [Credits](#credits).
@@ -25,6 +27,8 @@ If you build on this port, please keep his name and the [original license](LICEN
 ## Support the Windows port
 
 If RoboDust for Windows made you smile, [star this repository](https://github.com/thecodeblanks/RoboDust) or [buy CodeBlanks a coffee](https://buymeacoffee.com/codeblanks). It helps keep the port going.
+
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy CodeBlanks a coffee" height="50"></a>
 
 ## Yes, it will really delete things
 
@@ -104,6 +108,8 @@ Bu port üzerine bir şey yaparsanız, onun isteği üzerine adını ve [orijina
 ### Windows sürümüne destek
 
 RoboDust for Windows hoşunuza gittiyse [bu repoya yıldız verin](https://github.com/thecodeblanks/RoboDust) ya da [CodeBlanks'e bir kahve ısmarlayın](https://buymeacoffee.com/codeblanks). Windows sürümünün gelişmeye devam etmesine yardım eder.
+
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="CodeBlanks'e bir kahve ısmarla" height="50"></a>
 
 ### İndirme ve gereksinimler
 
