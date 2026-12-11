@@ -1,0 +1,12 @@
+bin/
+obj/
+build/
+x64/
+robodust_native/x64/
+robodust_native/build/
+RoboDust/robodust_native.dll
+.vs/
+*.user
+*.suo
+*.zip
+release/

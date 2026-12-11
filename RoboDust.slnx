@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RoboDust/RoboDust.csproj">
+    <BuildDependency Project="robodust_native/robodust_native.vcxproj" />
+    <Platform Solution="Debug|x64" Project="AnyCPU" />
+    <Platform Solution="Release|x64" Project="AnyCPU" />
+  </Project>
+  <Project Path="robodust_native/robodust_native.vcxproj" Id="25a7e33c-8430-4dea-8567-144dd67eabf7" />
+</Solution>
